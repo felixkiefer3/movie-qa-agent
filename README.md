@@ -5,7 +5,7 @@ A conversational AI agent that acts as a movie expert. It uses the Google Gemini
 ## Prerequisites
 
 Before you begin, ensure you have the following requirements:
-- [Python 3.12 or higher](https://www.python.org/downloads/) (if running locally).
+- [Python 3.13](https://www.python.org/downloads/) (if running locally).
 - [Docker](https://docs.docker.com/get-docker/) (if running via containers).
 - A Gemini API Key from [Google AI Studio](https://aistudio.google.com/app/apikey).
 - A TMDB API Key from [The Movie Database](https://www.themoviedb.org/settings/api).
